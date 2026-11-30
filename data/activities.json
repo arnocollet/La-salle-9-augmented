@@ -240,10 +240,10 @@
     "grade": "3e",
     "title": "Entraînement Brevet Blanc",
     "emoji": "💻",
-    "pdfUrl": "assets/pdfs/entrainement-brevet-blanc-1796034145379.pdf",
+    "pdfUrl": "assets/pdfs/entrainement-brevet-blanc-1796034629073.pdf",
     "pdfName": "Centres étrangers juin 2022.pdf",
-    "pdfEmbedUrl": "assets/pdfs/entrainement-brevet-blanc-1796034145379.pdf",
-    "pdfDownloadUrl": "assets/pdfs/entrainement-brevet-blanc-1796034145379.pdf",
+    "pdfEmbedUrl": "assets/pdfs/entrainement-brevet-blanc-1796034629073.pdf",
+    "pdfDownloadUrl": "assets/pdfs/entrainement-brevet-blanc-1796034629073.pdf",
     "scratchId": "822814191",
     "scratchIds": [
       "822814191"
@@ -251,6 +251,6 @@
     "displayOrder": 2,
     "active": true,
     "createdAt": "2026-11-30T10:22:27.958Z",
-    "updatedAt": "2026-11-30T10:22:27.958Z"
+    "updatedAt": "2026-11-30T10:30:31.113Z"
   }
 ]
