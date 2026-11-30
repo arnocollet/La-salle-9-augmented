@@ -49,7 +49,7 @@
       "282542420"
     ],
     "active": true,
-    "displayOrder": 3,
+    "displayOrder": 4,
     "createdAt": "2026-01-01T08:01:00.000Z",
     "updatedAt": "2026-07-22T05:52:05.479Z"
   },
@@ -67,7 +67,7 @@
       "144122707"
     ],
     "active": true,
-    "displayOrder": 4,
+    "displayOrder": 5,
     "createdAt": "2026-01-01T08:02:00.000Z",
     "updatedAt": "2026-07-22T06:02:37.844Z"
   },
@@ -86,7 +86,7 @@
       "311035974"
     ],
     "active": true,
-    "displayOrder": 5,
+    "displayOrder": 6,
     "createdAt": "2026-01-01T08:03:00.000Z",
     "updatedAt": "2026-07-22T06:16:10.309Z"
   },
@@ -252,5 +252,23 @@
     "active": true,
     "createdAt": "2026-11-30T10:22:27.958Z",
     "updatedAt": "2026-11-30T10:30:31.113Z"
+  },
+  {
+    "id": "3e-defis-traces-1796061509450",
+    "grade": "3e",
+    "title": "Défis tracés",
+    "emoji": "💻",
+    "pdfUrl": "assets/pdfs/defis-traces-1796061507218.pdf",
+    "pdfName": "Défis tracés.pdf",
+    "pdfEmbedUrl": "assets/pdfs/defis-traces-1796061507218.pdf",
+    "pdfDownloadUrl": "assets/pdfs/defis-traces-1796061507218.pdf",
+    "scratchId": "1445942473",
+    "scratchIds": [
+      "1445942473"
+    ],
+    "displayOrder": 3,
+    "active": true,
+    "createdAt": "2026-11-30T17:58:29.449Z",
+    "updatedAt": "2026-11-30T17:58:29.449Z"
   }
 ]
