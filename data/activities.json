@@ -270,5 +270,23 @@
     "active": true,
     "createdAt": "2026-11-30T17:58:29.449Z",
     "updatedAt": "2026-11-30T17:58:29.449Z"
+  },
+  {
+    "id": "4e-morellet-1-1797490327760",
+    "grade": "4e",
+    "title": "Morellet 1",
+    "emoji": "💻",
+    "pdfUrl": "assets/pdfs/morellet-1-1797490325269.pdf",
+    "pdfName": "Art et Scratch F Morellet1.pdf",
+    "pdfEmbedUrl": "assets/pdfs/morellet-1-1797490325269.pdf",
+    "pdfDownloadUrl": "assets/pdfs/morellet-1-1797490325269.pdf",
+    "scratchId": "873015506",
+    "scratchIds": [
+      "873015506"
+    ],
+    "displayOrder": 5,
+    "active": true,
+    "createdAt": "2026-12-17T06:52:07.759Z",
+    "updatedAt": "2026-12-17T06:52:07.759Z"
   }
 ]
