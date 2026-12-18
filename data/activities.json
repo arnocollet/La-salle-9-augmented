@@ -95,10 +95,10 @@
     "grade": "4e",
     "title": "La réciproque de Pythagore",
     "emoji": "📐",
-    "pdfUrl": "https://drive.google.com/file/d/1bZT-O_Lw_qw39Dk8sVeHp1Dqfukk4UGp/view?usp=drive_link",
-    "pdfName": "Consignes.pdf",
-    "pdfEmbedUrl": "https://drive.google.com/file/d/1bZT-O_Lw_qw39Dk8sVeHp1Dqfukk4UGp/preview",
-    "pdfDownloadUrl": "https://drive.google.com/uc?id=1bZT-O_Lw_qw39Dk8sVeHp1Dqfukk4UGp&export=download",
+    "pdfUrl": "assets/pdfs/la-reciproque-de-pythagore-1797572138444.pdf",
+    "pdfName": "Réciproque de Pythagore.pdf",
+    "pdfEmbedUrl": "assets/pdfs/la-reciproque-de-pythagore-1797572138444.pdf",
+    "pdfDownloadUrl": "assets/pdfs/la-reciproque-de-pythagore-1797572138444.pdf",
     "scratchId": "287154397",
     "scratchIds": [
       "287154397"
@@ -106,7 +106,7 @@
     "active": true,
     "displayOrder": 1,
     "createdAt": "2026-01-01T09:00:00.000Z",
-    "updatedAt": "2026-07-22T06:22:10.929Z"
+    "updatedAt": "2026-12-18T05:35:40.571Z"
   },
   {
     "id": "act-4e-angles",
