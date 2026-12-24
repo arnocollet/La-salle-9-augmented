@@ -276,10 +276,10 @@
     "grade": "4e",
     "title": "Morellet 1",
     "emoji": "💻",
-    "pdfUrl": "assets/pdfs/morellet-1-1798090273661.pdf",
-    "pdfName": "Art et Scratch F Morellet1.pdf",
-    "pdfEmbedUrl": "assets/pdfs/morellet-1-1798090273661.pdf",
-    "pdfDownloadUrl": "assets/pdfs/morellet-1-1798090273661.pdf",
+    "pdfUrl": "https://drive.google.com/file/d/1InF1VEoWdOKdVv6JiZ8qyPIQIuNUpA6w/view?usp=drive_link",
+    "pdfName": "Consignes.pdf",
+    "pdfEmbedUrl": "https://drive.google.com/file/d/1InF1VEoWdOKdVv6JiZ8qyPIQIuNUpA6w/preview",
+    "pdfDownloadUrl": "https://drive.google.com/uc?id=1InF1VEoWdOKdVv6JiZ8qyPIQIuNUpA6w&export=download",
     "scratchId": "873015506",
     "scratchIds": [
       "873015506"
@@ -287,6 +287,6 @@
     "displayOrder": 5,
     "active": true,
     "createdAt": "2026-12-17T06:52:07.759Z",
-    "updatedAt": "2026-12-24T05:31:16.230Z"
+    "updatedAt": "2026-12-24T05:32:59.605Z"
   }
 ]
