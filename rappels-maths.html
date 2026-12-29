@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Réviser les mathématiques du collège avec les chatbots de TAM.">
+  <title>Rappels de maths - La Salle 9</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=34">
+  <style>
+    .revision-main { max-width: 1300px; margin: 0 auto; padding: 2rem 1rem; }
+    .revision-main h1 { margin-bottom: .5rem; }
+    .revision-main p { margin: .5rem 0 1rem; }
+    .revision-frame { display: block; width: 100%; height: 80vh; min-height: 600px; border: 1px solid #cbd5e1; border-radius: 12px; background: white; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="La Salle 9 - Accueil"><img class="logo-image" src="assets/logo-providence.png" alt=""></a>
+      <nav aria-label="Navigation principale"><ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="scratch.html" class="nav-link">Scratch</a></li>
+        <li><a href="automatismes/index.html" class="nav-link">Automatismes</a></li>
+        <li><a href="calculateur-brevet.html" class="nav-link">Simulateur Brevet</a></li>
+        <li><a href="rappels-maths.html" class="nav-link active" aria-current="page">Rappels de maths</a></li>
+      </ul></nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-btn" aria-label="Changer le thème">
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" /><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72 1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" /></svg>
+        </button>
+        <button class="menu-toggle" id="menu-btn" aria-label="Menu principal" aria-expanded="false"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg></button>
+      </div>
+    </div>
+  </header>
+  <main class="revision-main">
+    <h1>Rappels de maths</h1>
+    <p>Choisis une notion et pose tes questions à TAM. Ressource proposée par V. Joly et utilisant ChatMD, créé par Cédric Eyssette.</p>
+    <p><a href="https://auxmaths.fr/chatMD/index.html" target="_blank" rel="noopener noreferrer">Ouvrir la ressource sur Auxmaths dans un nouvel onglet</a></p>
+    <iframe class="revision-frame" src="https://auxmaths.fr/chatMD/index.html" title="Rappels de cours et discussions avec TAM"></iframe>
+  </main>
+  <footer class="footer"><div class="container footer-content"><div class="footer-nav"><a href="index.html" class="footer-nav-link">Accueil</a><a href="scratch.html" class="footer-nav-link">Scratch</a><a href="automatismes/index.html" class="footer-nav-link">Automatismes</a><a href="calculateur-brevet.html" class="footer-nav-link">Simulateur Brevet</a></div><div class="copyright">Arnaud COLLET - Réalisé avec Codex</div></div></footer>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>
